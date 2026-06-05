@@ -1,5 +1,10 @@
 # Script-Locked Sales Coach
 
+## Live demo
+
+https://upwork-demo-126-senior-prompt-engin.vercel.app
+
+
 A focused proof of the **prompt + state architecture** for a real-time cold-call
 coach. It solves the two hardest problems from the spec:
 
